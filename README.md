@@ -22,6 +22,15 @@ A deterministic multi-agent pipeline that turns a car insurance claim (form, rep
 
 **[▶ Live demo](https://vericlaim-2bsy.streamlit.app/)** · `Python` `Streamlit` `RAG` `YOLO` `multi-agent`
 
+### 💬 [MNT-RH Assistant](https://github.com/theogreson/mednumtrust-hr-challenge/tree/BRANCH_2bsy) · team 2bsy, 1st place in the AXA HackShield 2026 final, Data & AI track
+An HR chatbot in French and English that answers from an SQL database and 16 documents, cites its sources, and only shows what each person is allowed to see. Built in a team of two, for a fictional company.
+- Access rights live in **PostgreSQL**, not in the prompt, so a tricked model still can't read a forbidden row
+- **0 of 34** red-team attacks succeeded after fixes (7 got through on the first run), with no data leaked
+- Also runs with **no language model at all**, using fixed rules and document search
+- My main parts: document search and reranking, the output filter for private data, the red-team set, and the monitoring dashboard
+
+`Python` `PostgreSQL` `pgvector` `RAG` `NL2SQL` `Docker Compose`
+
 ### 🎮 [ENXA GAME: The Fight for Agadir](https://github.com/NassimOUALI/ENXA_GAME)
 A 3D browser game set on a recreation of the ENSA Agadir campus. The director has turned the students into the *Graded*, and you have to fight your way through campus to stop him.
 - Wave survival, boss fights against corrupt teachers, shops, perks and walkable interior maps
@@ -40,7 +49,7 @@ An offline, game-agnostic interactive map viewer. Import a "pack" for any game (
 `TypeScript` `Tauri` `React` `pnpm monorepo` `Vitest`
 
 ### 🧱 [C Raycasting](https://github.com/NassimOUALI/C_Raycasting)
-A Wolfenstein-style raycasting engine written from scratch in C with OpenGL/GLUT, with textured walls. There's a playable JavaScript port on [my portfolio](https://nassimouali.github.io).
+A Wolfenstein-style raycasting engine written from scratch in C with OpenGL/GLUT, with textured walls.
 
 `C` `OpenGL` `GLUT`
 
