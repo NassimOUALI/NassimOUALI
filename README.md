@@ -1,7 +1,7 @@
 <h1 align="center">Hi, I'm Nassim (Nimo) 👋</h1>
 
 <p align="center">
-  Software engineering student at <b>ENSA Agadir</b>. I like building things you can actually play with:<br>
+  Software engineer focused on <b>Java and Spring Boot</b>. I like building things you can actually play with:<br>
   3D browser games, multi-agent AI pipelines, graphics from scratch, and solid Spring backends.
 </p>
 
